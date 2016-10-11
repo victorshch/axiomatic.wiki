@@ -1,0 +1,1 @@
+Каждый [по умолчанию] коммитит на свою ветку, которая называется <login>/<feature_name>. Например, preskes/objective-function. Потом будем мержить эти ветки на master. Т. е. feature branch workflow.
